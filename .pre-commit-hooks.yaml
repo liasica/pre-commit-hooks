@@ -1,6 +1,6 @@
 - id: ban-zap-chinese-key
   name: ban zap chinese key
-  entry: bash ban-zap-chinese-key.sh
+  entry: ./ban-zap-chinese-key.sh
   language: script
   files: \.go$
   description: Check for zap Chinese key usage in Go files
